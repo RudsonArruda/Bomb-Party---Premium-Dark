@@ -33,7 +33,7 @@
     let fullDict = [];
 
     async function loadDicts() {
-        const url = "https://raw.githubusercontent.com/RudsonArruda/Palavras-PT-BR-Frequentes-para-o-BombParty/refs/heads/main/Palavras%20PT-BR%20Frequentes%20para%20o%20BombParty.txt";
+        const url = "https://raw.githubusercontent.com/RudsonArruda/Bomb-Party---Premium-Dark/refs/heads/main/Palavras%20PT-BR%20Frequentes%20para%20o%20BombParty.txt";
         try {
             const resp = await fetch(url);
             const text = await resp.text();
